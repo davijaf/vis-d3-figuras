@@ -51,7 +51,7 @@
   const gt = svg.append("g").selectAll("g").data(titulos).join("g")
     .attr("transform", (d) => `translate(0,${d.y + 18})`);
   gt.append("text").attr("class", "grupo").attr("x", 0)
-    .text((d) => `${d.g.nome}: ${d.soma} classificações`);
+    .text((d) => `${d.g.nome}: ${d.g.cenarios.filter((c) => !c.conjunta).length} cenários, ${d.soma} classificações`);
 
   // Caminho de barra com a ponta de dados arredondada e a base reta.
   function barra(x0, x1, yy, h, r) {
