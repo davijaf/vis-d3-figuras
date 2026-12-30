@@ -1,0 +1,117 @@
+{
+ "extraido_em": "2026-12-17",
+ "fonte": "OpenAlex",
+ "campo": "título ou resumo, pesquisa exata",
+ "anos": "2023 a 2026",
+ "visualizacao": "(visualization OR visualisation OR visualizations OR visualisations OR dashboard OR dashboards OR \"visual analytics\")",
+ "facetas": {
+  "llm_educacao": {
+   "nome": "Modelos de linguagem na educação",
+   "termos": "(\"large language model\" OR \"large language models\" OR LLM OR LLMs) AND (education OR educational OR student OR students)",
+   "total": {
+    "n": 32997,
+    "pedido": "https://api.openalex.org/works?filter=title_and_abstract.search.exact%3A%28%22large+language+model%22+OR+%22large+language+models%22+OR+LLM+OR+LLMs%29+AND+%28education+OR+educational+OR+student+OR+students%29%2Cpublication_year%3A2023-2026"
+   },
+   "com_visualizacao": {
+    "n": 822,
+    "pedido": "https://api.openalex.org/works?filter=title_and_abstract.search.exact%3A%28%22large+language+model%22+OR+%22large+language+models%22+OR+LLM+OR+LLMs%29+AND+%28education+OR+educational+OR+student+OR+students%29+AND+%28visualization+OR+visualisation+OR+visualizations+OR+visualisations+OR+dashboard+OR+dashboards+OR+%22visual+analytics%22%29%2Cpublication_year%3A2023-2026"
+   },
+   "celulas": {
+    "percecao": {
+     "n": 18,
+     "pedido": "https://api.openalex.org/works?filter=title_and_abstract.search.exact%3A%28%22large+language+model%22+OR+%22large+language+models%22+OR+LLM+OR+LLMs%29+AND+%28education+OR+educational+OR+student+OR+students%29+AND+%28visualization+OR+visualisation+OR+visualizations+OR+visualisations+OR+dashboard+OR+dashboards+OR+%22visual+analytics%22%29+AND+%28perception+OR+perceptual%29%2Cpublication_year%3A2023-2026"
+    },
+    "avaliacao": {
+     "n": 97,
+     "pedido": "https://api.openalex.org/works?filter=title_and_abstract.search.exact%3A%28%22large+language+model%22+OR+%22large+language+models%22+OR+LLM+OR+LLMs%29+AND+%28education+OR+educational+OR+student+OR+students%29+AND+%28visualization+OR+visualisation+OR+visualizations+OR+visualisations+OR+dashboard+OR+dashboards+OR+%22visual+analytics%22%29+AND+%28%22user+study%22+OR+%22user+studies%22+OR+%22user+evaluation%22+OR+%22user+testing%22+OR+%22usability+study%22+OR+%22usability+test%22+OR+%22usability+testing%22+OR+%22usability+evaluation%22+OR+%22system+usability+scale%22+OR+participants%29%2Cpublication_year%3A2023-2026"
+    },
+    "incerteza": {
+     "n": 19,
+     "pedido": "https://api.openalex.org/works?filter=title_and_abstract.search.exact%3A%28%22large+language+model%22+OR+%22large+language+models%22+OR+LLM+OR+LLMs%29+AND+%28education+OR+educational+OR+student+OR+students%29+AND+%28visualization+OR+visualisation+OR+visualizations+OR+visualisations+OR+dashboard+OR+dashboards+OR+%22visual+analytics%22%29+AND+%28uncertainty+OR+uncertainties%29%2Cpublication_year%3A2023-2026"
+    },
+    "interacao": {
+     "n": 56,
+     "pedido": "https://api.openalex.org/works?filter=title_and_abstract.search.exact%3A%28%22large+language+model%22+OR+%22large+language+models%22+OR+LLM+OR+LLMs%29+AND+%28education+OR+educational+OR+student+OR+students%29+AND+%28visualization+OR+visualisation+OR+visualizations+OR+visualisations+OR+dashboard+OR+dashboards+OR+%22visual+analytics%22%29+AND+%28%22interactive+visualization%22+OR+%22interactive+visualizations%22+OR+%22interactive+visualisation%22+OR+%22interactive+visualisations%22+OR+%22interactive+dashboard%22+OR+%22interactive+dashboards%22+OR+%22interactive+visual%22+OR+%22interactive+chart%22+OR+%22interactive+charts%22+OR+%22interactive+data+visualization%22%29%2Cpublication_year%3A2023-2026"
+    }
+   }
+  },
+  "llm_explicavel": {
+   "nome": "Modelos de linguagem explicáveis ou auditáveis",
+   "termos": "(\"large language model\" OR \"large language models\" OR LLM OR LLMs) AND (explainability OR explainable OR interpretability OR interpretable OR audit OR auditing OR auditable)",
+   "total": {
+    "n": 36474,
+    "pedido": "https://api.openalex.org/works?filter=title_and_abstract.search.exact%3A%28%22large+language+model%22+OR+%22large+language+models%22+OR+LLM+OR+LLMs%29+AND+%28explainability+OR+explainable+OR+interpretability+OR+interpretable+OR+audit+OR+auditing+OR+auditable%29%2Cpublication_year%3A2023-2026"
+   },
+   "com_visualizacao": {
+    "n": 1157,
+    "pedido": "https://api.openalex.org/works?filter=title_and_abstract.search.exact%3A%28%22large+language+model%22+OR+%22large+language+models%22+OR+LLM+OR+LLMs%29+AND+%28explainability+OR+explainable+OR+interpretability+OR+interpretable+OR+audit+OR+auditing+OR+auditable%29+AND+%28visualization+OR+visualisation+OR+visualizations+OR+visualisations+OR+dashboard+OR+dashboards+OR+%22visual+analytics%22%29%2Cpublication_year%3A2023-2026"
+   },
+   "celulas": {
+    "percecao": {
+     "n": 31,
+     "pedido": "https://api.openalex.org/works?filter=title_and_abstract.search.exact%3A%28%22large+language+model%22+OR+%22large+language+models%22+OR+LLM+OR+LLMs%29+AND+%28explainability+OR+explainable+OR+interpretability+OR+interpretable+OR+audit+OR+auditing+OR+auditable%29+AND+%28visualization+OR+visualisation+OR+visualizations+OR+visualisations+OR+dashboard+OR+dashboards+OR+%22visual+analytics%22%29+AND+%28perception+OR+perceptual%29%2Cpublication_year%3A2023-2026"
+    },
+    "avaliacao": {
+     "n": 86,
+     "pedido": "https://api.openalex.org/works?filter=title_and_abstract.search.exact%3A%28%22large+language+model%22+OR+%22large+language+models%22+OR+LLM+OR+LLMs%29+AND+%28explainability+OR+explainable+OR+interpretability+OR+interpretable+OR+audit+OR+auditing+OR+auditable%29+AND+%28visualization+OR+visualisation+OR+visualizations+OR+visualisations+OR+dashboard+OR+dashboards+OR+%22visual+analytics%22%29+AND+%28%22user+study%22+OR+%22user+studies%22+OR+%22user+evaluation%22+OR+%22user+testing%22+OR+%22usability+study%22+OR+%22usability+test%22+OR+%22usability+testing%22+OR+%22usability+evaluation%22+OR+%22system+usability+scale%22+OR+participants%29%2Cpublication_year%3A2023-2026"
+    },
+    "incerteza": {
+     "n": 64,
+     "pedido": "https://api.openalex.org/works?filter=title_and_abstract.search.exact%3A%28%22large+language+model%22+OR+%22large+language+models%22+OR+LLM+OR+LLMs%29+AND+%28explainability+OR+explainable+OR+interpretability+OR+interpretable+OR+audit+OR+auditing+OR+auditable%29+AND+%28visualization+OR+visualisation+OR+visualizations+OR+visualisations+OR+dashboard+OR+dashboards+OR+%22visual+analytics%22%29+AND+%28uncertainty+OR+uncertainties%29%2Cpublication_year%3A2023-2026"
+    },
+    "interacao": {
+     "n": 126,
+     "pedido": "https://api.openalex.org/works?filter=title_and_abstract.search.exact%3A%28%22large+language+model%22+OR+%22large+language+models%22+OR+LLM+OR+LLMs%29+AND+%28explainability+OR+explainable+OR+interpretability+OR+interpretable+OR+audit+OR+auditing+OR+auditable%29+AND+%28visualization+OR+visualisation+OR+visualizations+OR+visualisations+OR+dashboard+OR+dashboards+OR+%22visual+analytics%22%29+AND+%28%22interactive+visualization%22+OR+%22interactive+visualizations%22+OR+%22interactive+visualisation%22+OR+%22interactive+visualisations%22+OR+%22interactive+dashboard%22+OR+%22interactive+dashboards%22+OR+%22interactive+visual%22+OR+%22interactive+chart%22+OR+%22interactive+charts%22+OR+%22interactive+data+visualization%22%29%2Cpublication_year%3A2023-2026"
+    }
+   }
+  },
+  "learning_analytics": {
+   "nome": "Learning analytics",
+   "termos": "\"learning analytics\"",
+   "total": {
+    "n": 10943,
+    "pedido": "https://api.openalex.org/works?filter=title_and_abstract.search.exact%3A%22learning+analytics%22%2Cpublication_year%3A2023-2026"
+   },
+   "com_visualizacao": {
+    "n": 1336,
+    "pedido": "https://api.openalex.org/works?filter=title_and_abstract.search.exact%3A%22learning+analytics%22+AND+%28visualization+OR+visualisation+OR+visualizations+OR+visualisations+OR+dashboard+OR+dashboards+OR+%22visual+analytics%22%29%2Cpublication_year%3A2023-2026"
+   },
+   "celulas": {
+    "percecao": {
+     "n": 25,
+     "pedido": "https://api.openalex.org/works?filter=title_and_abstract.search.exact%3A%22learning+analytics%22+AND+%28visualization+OR+visualisation+OR+visualizations+OR+visualisations+OR+dashboard+OR+dashboards+OR+%22visual+analytics%22%29+AND+%28perception+OR+perceptual%29%2Cpublication_year%3A2023-2026"
+    },
+    "avaliacao": {
+     "n": 121,
+     "pedido": "https://api.openalex.org/works?filter=title_and_abstract.search.exact%3A%22learning+analytics%22+AND+%28visualization+OR+visualisation+OR+visualizations+OR+visualisations+OR+dashboard+OR+dashboards+OR+%22visual+analytics%22%29+AND+%28%22user+study%22+OR+%22user+studies%22+OR+%22user+evaluation%22+OR+%22user+testing%22+OR+%22usability+study%22+OR+%22usability+test%22+OR+%22usability+testing%22+OR+%22usability+evaluation%22+OR+%22system+usability+scale%22+OR+participants%29%2Cpublication_year%3A2023-2026"
+    },
+    "incerteza": {
+     "n": 14,
+     "pedido": "https://api.openalex.org/works?filter=title_and_abstract.search.exact%3A%22learning+analytics%22+AND+%28visualization+OR+visualisation+OR+visualizations+OR+visualisations+OR+dashboard+OR+dashboards+OR+%22visual+analytics%22%29+AND+%28uncertainty+OR+uncertainties%29%2Cpublication_year%3A2023-2026"
+    },
+    "interacao": {
+     "n": 45,
+     "pedido": "https://api.openalex.org/works?filter=title_and_abstract.search.exact%3A%22learning+analytics%22+AND+%28visualization+OR+visualisation+OR+visualizations+OR+visualisations+OR+dashboard+OR+dashboards+OR+%22visual+analytics%22%29+AND+%28%22interactive+visualization%22+OR+%22interactive+visualizations%22+OR+%22interactive+visualisation%22+OR+%22interactive+visualisations%22+OR+%22interactive+dashboard%22+OR+%22interactive+dashboards%22+OR+%22interactive+visual%22+OR+%22interactive+chart%22+OR+%22interactive+charts%22+OR+%22interactive+data+visualization%22%29%2Cpublication_year%3A2023-2026"
+    }
+   }
+  }
+ },
+ "subareas": {
+  "percecao": {
+   "nome": "Perceção",
+   "termos": "(perception OR perceptual)"
+  },
+  "avaliacao": {
+   "nome": "Avaliação com utilizadores",
+   "termos": "(\"user study\" OR \"user studies\" OR \"user evaluation\" OR \"user testing\" OR \"usability study\" OR \"usability test\" OR \"usability testing\" OR \"usability evaluation\" OR \"system usability scale\" OR participants)"
+  },
+  "incerteza": {
+   "nome": "Incerteza",
+   "termos": "(uncertainty OR uncertainties)"
+  },
+  "interacao": {
+   "nome": "Visualização interativa",
+   "termos": "(\"interactive visualization\" OR \"interactive visualizations\" OR \"interactive visualisation\" OR \"interactive visualisations\" OR \"interactive dashboard\" OR \"interactive dashboards\" OR \"interactive visual\" OR \"interactive chart\" OR \"interactive charts\" OR \"interactive data visualization\")"
+  }
+ }
+}

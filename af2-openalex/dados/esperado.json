@@ -1,0 +1,30 @@
+{
+ "extraido_em": "2026-12-24",
+ "anos": "2023 a 2026",
+ "contagens": {
+  "llm": {
+   "n": 350577,
+   "pedido": "https://api.openalex.org/works?filter=title_and_abstract.search.exact%3A%28%22large+language+model%22+OR+%22large+language+models%22+OR+LLM+OR+LLMs%29%2Cpublication_year%3A2023-2026"
+  },
+  "llm_vis": {
+   "n": 5826,
+   "pedido": "https://api.openalex.org/works?filter=title_and_abstract.search.exact%3A%28%22large+language+model%22+OR+%22large+language+models%22+OR+LLM+OR+LLMs%29+AND+%28visualization+OR+visualisation+OR+visualizations+OR+visualisations+OR+dashboard+OR+dashboards+OR+%22visual+analytics%22%29%2Cpublication_year%3A2023-2026"
+  },
+  "llm_edu": {
+   "n": 33463,
+   "pedido": "https://api.openalex.org/works?filter=title_and_abstract.search.exact%3A%28%22large+language+model%22+OR+%22large+language+models%22+OR+LLM+OR+LLMs%29+AND+%28education+OR+educational+OR+student+OR+students%29%2Cpublication_year%3A2023-2026"
+  },
+  "llm_edu_vis": {
+   "n": 838,
+   "pedido": "https://api.openalex.org/works?filter=title_and_abstract.search.exact%3A%28%22large+language+model%22+OR+%22large+language+models%22+OR+LLM+OR+LLMs%29+AND+%28education+OR+educational+OR+student+OR+students%29+AND+%28visualization+OR+visualisation+OR+visualizations+OR+visualisations+OR+dashboard+OR+dashboards+OR+%22visual+analytics%22%29%2Cpublication_year%3A2023-2026"
+  },
+  "edu": {
+   "n": 3598440,
+   "pedido": "https://api.openalex.org/works?filter=title_and_abstract.search.exact%3A%28education+OR+educational+OR+student+OR+students%29%2Cpublication_year%3A2023-2026"
+  },
+  "edu_vis": {
+   "n": 40011,
+   "pedido": "https://api.openalex.org/works?filter=title_and_abstract.search.exact%3A%28education+OR+educational+OR+student+OR+students%29+AND+%28visualization+OR+visualisation+OR+visualizations+OR+visualisations+OR+dashboard+OR+dashboards+OR+%22visual+analytics%22%29%2Cpublication_year%3A2023-2026"
+  }
+ }
+}

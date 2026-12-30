@@ -1,0 +1,1265 @@
+{
+ "extraido_em": "2026-12-17",
+ "fonte": "OpenAlex (https://openalex.org)",
+ "campo": "título ou resumo, pesquisa exata (sem redução das palavras ao radical)",
+ "anos": "2023 a 2026",
+ "termos_base": "(\"large language model\" OR \"large language models\" OR LLM OR LLMs) AND (education OR educational OR student OR students)",
+ "series": {
+  "base": {
+   "pedido": "https://api.openalex.org/works?filter=title_and_abstract.search.exact%3A%28%22large+language+model%22+OR+%22large+language+models%22+OR+LLM+OR+LLMs%29+AND+%28education+OR+educational+OR+student+OR+students%29%2Cpublication_year%3A2023-2026&group_by=publication_year",
+   "total": 32997,
+   "grupos": [
+    {
+     "chave": "2026",
+     "nome": "2026",
+     "n": 18347
+    },
+    {
+     "chave": "2025",
+     "nome": "2025",
+     "n": 9199
+    },
+    {
+     "chave": "2024",
+     "nome": "2024",
+     "n": 4202
+    },
+    {
+     "chave": "2023",
+     "nome": "2023",
+     "n": 1249
+    }
+   ]
+  },
+  "visualizacao": {
+   "pedido": "https://api.openalex.org/works?filter=title_and_abstract.search.exact%3A%28%22large+language+model%22+OR+%22large+language+models%22+OR+LLM+OR+LLMs%29+AND+%28education+OR+educational+OR+student+OR+students%29+AND+%28visualization+OR+visualisation+OR+visualizations+OR+visualisations%29%2Cpublication_year%3A2023-2026&group_by=publication_year",
+   "total": 598,
+   "grupos": [
+    {
+     "chave": "2026",
+     "nome": "2026",
+     "n": 335
+    },
+    {
+     "chave": "2025",
+     "nome": "2025",
+     "n": 189
+    },
+    {
+     "chave": "2024",
+     "nome": "2024",
+     "n": 57
+    },
+    {
+     "chave": "2023",
+     "nome": "2023",
+     "n": 17
+    }
+   ]
+  },
+  "dashboard": {
+   "pedido": "https://api.openalex.org/works?filter=title_and_abstract.search.exact%3A%28%22large+language+model%22+OR+%22large+language+models%22+OR+LLM+OR+LLMs%29+AND+%28education+OR+educational+OR+student+OR+students%29+AND+%28dashboard+OR+dashboards%29%2Cpublication_year%3A2023-2026&group_by=publication_year",
+   "total": 252,
+   "grupos": [
+    {
+     "chave": "2026",
+     "nome": "2026",
+     "n": 171
+    },
+    {
+     "chave": "2025",
+     "nome": "2025",
+     "n": 65
+    },
+    {
+     "chave": "2024",
+     "nome": "2024",
+     "n": 13
+    },
+    {
+     "chave": "2023",
+     "nome": "2023",
+     "n": 3
+    }
+   ]
+  },
+  "analise_visual": {
+   "pedido": "https://api.openalex.org/works?filter=title_and_abstract.search.exact%3A%28%22large+language+model%22+OR+%22large+language+models%22+OR+LLM+OR+LLMs%29+AND+%28education+OR+educational+OR+student+OR+students%29+AND+%22visual+analytics%22%2Cpublication_year%3A2023-2026&group_by=publication_year",
+   "total": 18,
+   "grupos": [
+    {
+     "chave": "2026",
+     "nome": "2026",
+     "n": 10
+    },
+    {
+     "chave": "2024",
+     "nome": "2024",
+     "n": 4
+    },
+    {
+     "chave": "2025",
+     "nome": "2025",
+     "n": 4
+    }
+   ]
+  },
+  "qualquer": {
+   "pedido": "https://api.openalex.org/works?filter=title_and_abstract.search.exact%3A%28%22large+language+model%22+OR+%22large+language+models%22+OR+LLM+OR+LLMs%29+AND+%28education+OR+educational+OR+student+OR+students%29+AND+%28visualization+OR+visualisation+OR+visualizations+OR+visualisations+OR+dashboard+OR+dashboards+OR+%22visual+analytics%22%29%2Cpublication_year%3A2023-2026&group_by=publication_year",
+   "total": 822,
+   "grupos": [
+    {
+     "chave": "2026",
+     "nome": "2026",
+     "n": 490
+    },
+    {
+     "chave": "2025",
+     "nome": "2025",
+     "n": 243
+    },
+    {
+     "chave": "2024",
+     "nome": "2024",
+     "n": 70
+    },
+    {
+     "chave": "2023",
+     "nome": "2023",
+     "n": 19
+    }
+   ]
+  }
+ },
+ "fontes": {
+  "qualquer": {
+   "pedido": "https://api.openalex.org/works?filter=title_and_abstract.search.exact%3A%28%22large+language+model%22+OR+%22large+language+models%22+OR+LLM+OR+LLMs%29+AND+%28education+OR+educational+OR+student+OR+students%29+AND+%28visualization+OR+visualisation+OR+visualizations+OR+visualisations+OR+dashboard+OR+dashboards+OR+%22visual+analytics%22%29%2Cpublication_year%3A2023-2026&group_by=primary_location.source.id",
+   "total": 822,
+   "grupos": [
+    {
+     "chave": "https://openalex.org/S4306400562",
+     "nome": "Zenodo (CERN European Organization for Nuclear Research)",
+     "n": 81
+    },
+    {
+     "chave": "https://openalex.org/S4306400194",
+     "nome": "arXiv",
+     "n": 41
+    },
+    {
+     "chave": "https://openalex.org/S4210172589",
+     "nome": "SSRN Electronic Journal",
+     "n": 15
+    },
+    {
+     "chave": "https://openalex.org/S106296714",
+     "nome": "Lecture notes in computer science",
+     "n": 12
+    },
+    {
+     "chave": "https://openalex.org/S4210240841",
+     "nome": "INTERANTIONAL JOURNAL OF SCIENTIFIC RESEARCH IN ENGINEERING AND MANAGEMENT",
+     "n": 10
+    },
+    {
+     "chave": "https://openalex.org/S2764566388",
+     "nome": "International Journal for Research in Applied Science and Engineering Technology",
+     "n": 8
+    },
+    {
+     "chave": "https://openalex.org/S2764900261",
+     "nome": "Communications in computer and information science",
+     "n": 7
+    },
+    {
+     "chave": "https://openalex.org/S4220651193",
+     "nome": "EDULEARN proceedings",
+     "n": 7
+    },
+    {
+     "chave": "https://openalex.org/S4306402609",
+     "nome": "DR-NTU (Nanyang Technological University)",
+     "n": 6
+    },
+    {
+     "chave": "https://openalex.org/S4306525896",
+     "nome": "Research Square",
+     "n": 6
+    },
+    {
+     "chave": "https://openalex.org/S6309402219",
+     "nome": "Preprints.org",
+     "n": 6
+    },
+    {
+     "chave": "https://openalex.org/S4363607793",
+     "nome": "IEEE Frontiers in Education Conference (FIE)",
+     "n": 5
+    },
+    {
+     "chave": "https://openalex.org/S4377196282",
+     "nome": "Figshare",
+     "n": 5
+    },
+    {
+     "chave": "https://openalex.org/S4387282513",
+     "nome": "International Research Journal of Modernization in Engineering Technology and Science",
+     "n": 5
+    },
+    {
+     "chave": "https://openalex.org/S7407086742",
+     "nome": "International Conference on Learning Analytics and Knowledge (LAK)",
+     "n": 5
+    },
+    {
+     "chave": "https://openalex.org/S4210169156",
+     "nome": "Lecture notes in networks and systems",
+     "n": 4
+    },
+    {
+     "chave": "https://openalex.org/S4306401127",
+     "nome": "OSF Preprints (OSF Preprints)",
+     "n": 4
+    },
+    {
+     "chave": "https://openalex.org/S4306463075",
+     "nome": "CRC Press eBooks",
+     "n": 4
+    },
+    {
+     "chave": "https://openalex.org/S4363608709",
+     "nome": "ACM Technical Symposium on Computer Science Education (SIGCSE)",
+     "n": 4
+    },
+    {
+     "chave": "https://openalex.org/S110346167",
+     "nome": "British Journal of Educational Technology",
+     "n": 3
+    },
+    {
+     "chave": "https://openalex.org/S2764477435",
+     "nome": "Advances in Education",
+     "n": 3
+    },
+    {
+     "chave": "https://openalex.org/S3005729997",
+     "nome": "medRxiv",
+     "n": 3
+    },
+    {
+     "chave": "https://openalex.org/S4210204615",
+     "nome": "CEUR Workshop Proceedings",
+     "n": 3
+    },
+    {
+     "chave": "https://openalex.org/S4210205812",
+     "nome": "Applied Sciences",
+     "n": 3
+    },
+    {
+     "chave": "https://openalex.org/S4210207214",
+     "nome": "International Journal For Multidisciplinary Research",
+     "n": 3
+    },
+    {
+     "chave": "https://openalex.org/S4210212741",
+     "nome": "JMIR Medical Education",
+     "n": 3
+    },
+    {
+     "chave": "https://openalex.org/S4220650861",
+     "nome": "INTED proceedings",
+     "n": 3
+    },
+    {
+     "chave": "https://openalex.org/S4220651900",
+     "nome": "ICERI proceedings",
+     "n": 3
+    },
+    {
+     "chave": "https://openalex.org/S4306402512",
+     "nome": "HAL",
+     "n": 3
+    },
+    {
+     "chave": "https://openalex.org/S4306402567",
+     "nome": "bioRxiv (Cold Spring Harbor Laboratory)",
+     "n": 3
+    },
+    {
+     "chave": "https://openalex.org/S4363608631",
+     "nome": "American Educational Research Association Annual Meeting (AERA)",
+     "n": 3
+    },
+    {
+     "chave": "https://openalex.org/S4389158016",
+     "nome": "INTERNATIONAL JOURNAL OF CREATIVE RESEARCH THOUGHTS",
+     "n": 3
+    },
+    {
+     "chave": "https://openalex.org/S4393918199",
+     "nome": "ACM International Conference on Information and Knowledge Management (CIKM)",
+     "n": 3
+    },
+    {
+     "chave": "https://openalex.org/S7407053148",
+     "nome": "Underline Science Inc.",
+     "n": 3
+    },
+    {
+     "chave": "https://openalex.org/S7407087266",
+     "nome": "ACM Conference on Learning @ Scale (L@S)",
+     "n": 3
+    },
+    {
+     "chave": "https://openalex.org/S84775595",
+     "nome": "IEEE Transactions on Visualization and Computer Graphics",
+     "n": 3
+    },
+    {
+     "chave": "https://openalex.org/S120348307",
+     "nome": "Procedia Computer Science",
+     "n": 2
+    },
+    {
+     "chave": "https://openalex.org/S144187503",
+     "nome": "BMC Medical Education",
+     "n": 2
+    },
+    {
+     "chave": "https://openalex.org/S159433931",
+     "nome": "Computer Applications in Engineering Education",
+     "n": 2
+    },
+    {
+     "chave": "https://openalex.org/S171267539",
+     "nome": "International Journal of Artificial Intelligence in Education",
+     "n": 2
+    },
+    {
+     "chave": "https://openalex.org/S19793444",
+     "nome": "Academic Medicine",
+     "n": 2
+    },
+    {
+     "chave": "https://openalex.org/S23629721",
+     "nome": "International Journal of Advanced Computer Science and Applications",
+     "n": 2
+    },
+    {
+     "chave": "https://openalex.org/S2485537415",
+     "nome": "IEEE Access",
+     "n": 2
+    },
+    {
+     "chave": "https://openalex.org/S2595931848",
+     "nome": "Frontiers in Public Health",
+     "n": 2
+    },
+    {
+     "chave": "https://openalex.org/S2596526815",
+     "nome": "Frontiers in Education",
+     "n": 2
+    },
+    {
+     "chave": "https://openalex.org/S2597052008",
+     "nome": "Frontiers in Medicine",
+     "n": 2
+    },
+    {
+     "chave": "https://openalex.org/S2737791640",
+     "nome": "Journal of Information Systems Engineering & Management",
+     "n": 2
+    },
+    {
+     "chave": "https://openalex.org/S2738008561",
+     "nome": "Education Sciences",
+     "n": 2
+    },
+    {
+     "chave": "https://openalex.org/S2738950867",
+     "nome": "Cureus",
+     "n": 2
+    },
+    {
+     "chave": "https://openalex.org/S2764461748",
+     "nome": "Studies in computational intelligence",
+     "n": 2
+    },
+    {
+     "chave": "https://openalex.org/S4210170686",
+     "nome": "Frontiers in Digital Health",
+     "n": 2
+    },
+    {
+     "chave": "https://openalex.org/S4210177413",
+     "nome": "International Journal of Interactive Mobile Technologies (iJIM)",
+     "n": 2
+    },
+    {
+     "chave": "https://openalex.org/S4210191458",
+     "nome": "Proceedings of the AAAI Conference on Artificial Intelligence",
+     "n": 2
+    },
+    {
+     "chave": "https://openalex.org/S4210198145",
+     "nome": "IEEE Symposium on Visual Languages and Human-Centric Computing (VL/HCC)",
+     "n": 2
+    },
+    {
+     "chave": "https://openalex.org/S4210200511",
+     "nome": "AI",
+     "n": 2
+    },
+    {
+     "chave": "https://openalex.org/S4210201646",
+     "nome": "Lecture notes in educational technology",
+     "n": 2
+    },
+    {
+     "chave": "https://openalex.org/S4210211086",
+     "nome": "Frontiers in Computer Science",
+     "n": 2
+    },
+    {
+     "chave": "https://openalex.org/S4210216571",
+     "nome": "Lecture notes on data engineering and communications technologies",
+     "n": 2
+    },
+    {
+     "chave": "https://openalex.org/S4210220416",
+     "nome": "Discover Artificial Intelligence",
+     "n": 2
+    },
+    {
+     "chave": "https://openalex.org/S4210226397",
+     "nome": "Multidisciplinary Reviews",
+     "n": 2
+    },
+    {
+     "chave": "https://openalex.org/S4210234749",
+     "nome": "JMIR Formative Research",
+     "n": 2
+    },
+    {
+     "chave": "https://openalex.org/S4210239267",
+     "nome": "Journal of Information Processing",
+     "n": 2
+    },
+    {
+     "chave": "https://openalex.org/S4220651087",
+     "nome": "Anais do Simpósio Brasileiro de Informática na Educação",
+     "n": 2
+    },
+    {
+     "chave": "https://openalex.org/S4220651630",
+     "nome": "International Journal of Research Publication and Reviews",
+     "n": 2
+    },
+    {
+     "chave": "https://openalex.org/S4306400248",
+     "nome": "VTechWorks (Virginia Tech)",
+     "n": 2
+    },
+    {
+     "chave": "https://openalex.org/S4306401777",
+     "nome": "Apollo (University of Cambridge)",
+     "n": 2
+    },
+    {
+     "chave": "https://openalex.org/S4306402198",
+     "nome": "Texas Digital Library (University of Texas)",
+     "n": 2
+    },
+    {
+     "chave": "https://openalex.org/S4306402421",
+     "nome": "Archivo Digital UPM (Universidad Politécnica de Madrid)",
+     "n": 2
+    },
+    {
+     "chave": "https://openalex.org/S4306402530",
+     "nome": "EdArXiv (OSF Preprints)",
+     "n": 2
+    },
+    {
+     "chave": "https://openalex.org/S4306463236",
+     "nome": "Emerald Group Publishing Limited eBooks",
+     "n": 2
+    },
+    {
+     "chave": "https://openalex.org/S4306463937",
+     "nome": "Springer eBooks",
+     "n": 2
+    },
+    {
+     "chave": "https://openalex.org/S4306508951",
+     "nome": "EGU General Assembly Conference Abstracts",
+     "n": 2
+    },
+    {
+     "chave": "https://openalex.org/S4363604296",
+     "nome": "Authorea",
+     "n": 2
+    },
+    {
+     "chave": "https://openalex.org/S4363607709",
+     "nome": "IEEE International Conference on Big Data (BigData)",
+     "n": 2
+    },
+    {
+     "chave": "https://openalex.org/S4363607828",
+     "nome": "IEEE Global Engineering Education Conference (EDUCON)",
+     "n": 2
+    },
+    {
+     "chave": "https://openalex.org/S4363608721",
+     "nome": "Proceedings of Machine Learning Research",
+     "n": 2
+    },
+    {
+     "chave": "https://openalex.org/S4363608917",
+     "nome": "International Conference on Big Data and Informatization Education (ICBDIE)",
+     "n": 2
+    },
+    {
+     "chave": "https://openalex.org/S4393915740",
+     "nome": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+     "n": 2
+    },
+    {
+     "chave": "https://openalex.org/S4393916909",
+     "nome": "Visualization",
+     "n": 2
+    },
+    {
+     "chave": "https://openalex.org/S4404675407",
+     "nome": "International Journal of Scientific Research and Modern Technology",
+     "n": 2
+    },
+    {
+     "chave": "https://openalex.org/S4404677736",
+     "nome": "Wuli yu gongcheng",
+     "n": 2
+    },
+    {
+     "chave": "https://openalex.org/S4406922578",
+     "nome": "Brandeis Institutional Repository",
+     "n": 2
+    },
+    {
+     "chave": "https://openalex.org/S5407000720",
+     "nome": "Iconic Research and Engineering Journals",
+     "n": 2
+    },
+    {
+     "chave": "https://openalex.org/S7407050956",
+     "nome": "Open Science Framework",
+     "n": 2
+    },
+    {
+     "chave": "https://openalex.org/S7407051695",
+     "nome": "IEEE DataPort",
+     "n": 2
+    },
+    {
+     "chave": "https://openalex.org/S7407053236",
+     "nome": "Libra",
+     "n": 2
+    },
+    {
+     "chave": "https://openalex.org/S7407055135",
+     "nome": "Νημερτής",
+     "n": 2
+    },
+    {
+     "chave": "https://openalex.org/S7407086140",
+     "nome": "International Conference on Computer Science and Technologies in Education (CSTE)",
+     "n": 2
+    },
+    {
+     "chave": "https://openalex.org/S7407086775",
+     "nome": "ACM International Conference on Intelligent User Interfaces (IUI)",
+     "n": 2
+    },
+    {
+     "chave": "https://openalex.org/S7407087763",
+     "nome": "International Conference on Computation System and Information Technology for Sustainable Solutions (CSITSS)",
+     "n": 2
+    },
+    {
+     "chave": "https://openalex.org/S7407087974",
+     "nome": "International Conference on Computer Science and Management Technology (ICCSMT)",
+     "n": 2
+    },
+    {
+     "chave": "https://openalex.org/S7407088008",
+     "nome": "IEEE Working Conference on Software Visualization (VISSOFT)",
+     "n": 2
+    },
+    {
+     "chave": "https://openalex.org/S7407088408",
+     "nome": "International Conference on Information and Education Technology (ICIET)",
+     "n": 2
+    },
+    {
+     "chave": "https://openalex.org/S7407089140",
+     "nome": "International Conference on Information Education and Artificial Intelligence (ICIEAI)",
+     "n": 2
+    },
+    {
+     "chave": "https://openalex.org/S7407096233",
+     "nome": "International Conference on Artificial Intelligence, Systems, and Emerging Technologies (ICAISET)",
+     "n": 2
+    },
+    {
+     "chave": "https://openalex.org/S7407096993",
+     "nome": "International Conference on Intelligent Education and Computer Technology (IECT)",
+     "n": 2
+    },
+    {
+     "chave": "https://openalex.org/S7407107701",
+     "nome": "International Conference on Artificial Intelligence and Educational Systems",
+     "n": 2
+    },
+    {
+     "chave": "https://openalex.org/S102399824",
+     "nome": "Quality & Quantity",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S105208853",
+     "nome": "Journal of Chemical Education",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S105380075",
+     "nome": "IEEE Computer Graphics and Applications",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S107737141",
+     "nome": "Journal of Communication",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S110206669",
+     "nome": "Multimedia Tools and Applications",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S110533041",
+     "nome": "International Journal of Radiation Oncology*Biology*Physics",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S110775909",
+     "nome": "Research in Language",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S114840262",
+     "nome": "Educational Technology Research and Development",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S129060628",
+     "nome": "Diabetes",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S129839026",
+     "nome": "Journal of the American Medical Informatics Association",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S13144211",
+     "nome": "Expert Systems with Applications",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S131442419",
+     "nome": "International Journal of Software Engineering and Knowledge Engineering",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S133078663",
+     "nome": "Cognitive Computation",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S133324295",
+     "nome": "Langenbeck s Archives of Surgery",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S134316426",
+     "nome": "Journal of the American College of Surgeons",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S137478622",
+     "nome": "Behavior Research Methods",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S138959710",
+     "nome": "Computer Methods and Programs in Biomedicine",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S139212996",
+     "nome": "Clinical Chemistry",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S147958056",
+     "nome": "Anatomical Science International",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S149146142",
+     "nome": "International Journal of Innovation and Technology Management",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S15137598",
+     "nome": "Journal of Clinical Oncology",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S155967237",
+     "nome": "Journal of Clinical Anesthesia",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S159051371",
+     "nome": "Renal Failure",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S166722454",
+     "nome": "Education and Information Technologies",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S167039476",
+     "nome": "The American Journal of Comparative Law",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S168512290",
+     "nome": "Interiors Design Architecture and Culture",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S168522863",
+     "nome": "Cancer Research",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S169515672",
+     "nome": "Education for Chemical Engineers",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S17395904",
+     "nome": "International Statistical Review",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S177542251",
+     "nome": "Journal of medical imaging and radiation sciences",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S177566603",
+     "nome": "Ophthalmic Research",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S180054134",
+     "nome": "International Journal of Information and Learning Technology",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S190629608",
+     "nome": "Algorithms",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S191833357",
+     "nome": "The American Biology Teacher",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S201546697",
+     "nome": "Journal of University of Science and Technology Beijing",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S201829030",
+     "nome": "Progress in Nuclear Energy",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S205010575",
+     "nome": "Information and Software Technology",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S22862804",
+     "nome": "Physics of Fluids",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S23081460",
+     "nome": "Journal of Cytology",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S2506067282",
+     "nome": "SoftwareX",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S2736465063",
+     "nome": "Journal of Imaging",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S2737146171",
+     "nome": "Fashion and Textiles",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S2737215817",
+     "nome": "The international archives of the photogrammetry, remote sensing and spatial information sciences/International archives of the photogrammetry, remote sensing and spatial information sciences",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S2737368440",
+     "nome": "Journal of Intelligence",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S2737382968",
+     "nome": "EPJ Quantum Technology",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S2738238905",
+     "nome": "Informatics",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S2738348041",
+     "nome": "Technologies",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S2739104894",
+     "nome": "Interaction design & architecture(s)/ID&A Interaction design & architecture(s)",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S2754281505",
+     "nome": "Plastic & Reconstructive Surgery Global Open",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S2764368370",
+     "nome": "Global Cardiology Science and Practice",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S2764386890",
+     "nome": "Medical Science Educator",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S2764408626",
+     "nome": "IAES International Journal of Artificial Intelligence",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S2764428800",
+     "nome": "Creative Education Studies",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S2764431341",
+     "nome": "ISPRS International Journal of Geo-Information",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S2764443953",
+     "nome": "International Journal of Learning Teaching and Educational Research",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S2764455111",
+     "nome": "PubMed Central",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S2764482045",
+     "nome": "Endoscopic Ultrasound",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S2764494557",
+     "nome": "Nature Astronomy",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S2764535096",
+     "nome": "Information Systems Education Journal",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S2764578428",
+     "nome": "The Edgar Allan Poe Review",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S2764616832",
+     "nome": "Behavior Analysis in Practice",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S2764624052",
+     "nome": "European Journal of Special Education Research",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S2764710926",
+     "nome": "Shandong kexue",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S2764739610",
+     "nome": "Science World Journal",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S2764905038",
+     "nome": "Advances in intelligent systems and computing",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S2765033941",
+     "nome": "Journal of Morphological Sciences",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S28640989",
+     "nome": "Clinics in Colon and Rectal Surgery",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S2898150413",
+     "nome": "Visual Informatics",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S30525748",
+     "nome": "The Journal of Urology",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S32993367",
+     "nome": "American Journal of Pharmaceutical Education",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S34838331",
+     "nome": "Future Internet",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S37151855",
+     "nome": "Journal of Medical Systems",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S40489520",
+     "nome": "ANZ Journal of Surgery",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S4210167893",
+     "nome": "Communications Medicine",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S4210169140",
+     "nome": "Asian Journal of Engineering and Applied Technology",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S4210170222",
+     "nome": "JITU: Journal Informatic Technology And Communication",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S4210170959",
+     "nome": "The Journal of English Literacy Education: The Teaching and Learning of English as a Foreign Language",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S4210173563",
+     "nome": "Indian Journal of Vascular and Endovascular Surgery",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S4210174305",
+     "nome": "International Journal of Advanced Medical and Health Research",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S4210175227",
+     "nome": "Journal of Digital Contents Society",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S4210175382",
+     "nome": "TECHNICAL SCIENCES AND TECHNOLOGIES",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S4210175901",
+     "nome": "Pendas: Jurnal Ilmiah Pendidikan Dasar",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S4210175987",
+     "nome": "Vìsnik Čerkasʹkogo unìversitetu. Serìâ Pedagogìčnì naukii/Vìsnik Čerkasʹkogo unìversitetu. Serìâ Pedagogìčnì nauki",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S4210176734",
+     "nome": "Synthesis lectures on visualization",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S4210178187",
+     "nome": "Information Discovery and Delivery",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S4210179765",
+     "nome": "Studies in health technology and informatics",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S4210179954",
+     "nome": "Lecture notes in electrical engineering",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S4210180307",
+     "nome": "Journal of Computer Science and Technology Studies",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S4210180746",
+     "nome": "Advances in computational intelligence and robotics book series",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S4210182026",
+     "nome": "Architecture",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S4210183365",
+     "nome": "Software",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S4210184096",
+     "nome": "Jurnal Penelitian Pembelajaran Fisika",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S4210184577",
+     "nome": "Jurnal Pendidikan MIPA",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S4210185390",
+     "nome": "Digital",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S4210185829",
+     "nome": "Bitlis Eren Üniversitesi Fen Bilimleri Dergisi",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S4210189963",
+     "nome": "International Journal of Innovative Science and Research Technology (IJISRT)",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S4210190811",
+     "nome": "International Journal of Human-Computer Studies",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S4210190877",
+     "nome": "Future Foods",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S4210191137",
+     "nome": "Buildings",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S4210191605",
+     "nome": "Computers, Materials & Continua",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S4210192707",
+     "nome": "Main Issues Of Pedagogy And Psychology",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S4210194931",
+     "nome": "Gazi Journal of Engineering Sciences",
+     "n": 1
+    },
+    {
+     "chave": "https://openalex.org/S4210195248",
+     "nome": "Hawaii International Conference on System Sciences (HICSS)",
+     "n": 1
+    }
+   ]
+  }
+ },
+ "tipos_fonte": {
+  "base": {
+   "pedido": "https://api.openalex.org/works?filter=title_and_abstract.search.exact%3A%28%22large+language+model%22+OR+%22large+language+models%22+OR+LLM+OR+LLMs%29+AND+%28education+OR+educational+OR+student+OR+students%29%2Cpublication_year%3A2023-2026&group_by=primary_location.source.type",
+   "total": 32997,
+   "grupos": [
+    {
+     "chave": "https://openalex.org/source-types/journal",
+     "nome": "journal",
+     "n": 13423
+    },
+    {
+     "chave": "https://openalex.org/source-types/repository",
+     "nome": "repository",
+     "n": 8315
+    },
+    {
+     "chave": "https://openalex.org/source-types/conference",
+     "nome": "conference",
+     "n": 7356
+    },
+    {
+     "chave": "https://openalex.org/source-types/book%20series",
+     "nome": "book series",
+     "n": 1978
+    },
+    {
+     "chave": "https://openalex.org/source-types/ebook%20platform",
+     "nome": "ebook platform",
+     "n": 762
+    },
+    {
+     "chave": "https://openalex.org/source-types/other",
+     "nome": "other",
+     "n": 4
+    }
+   ]
+  },
+  "qualquer": {
+   "pedido": "https://api.openalex.org/works?filter=title_and_abstract.search.exact%3A%28%22large+language+model%22+OR+%22large+language+models%22+OR+LLM+OR+LLMs%29+AND+%28education+OR+educational+OR+student+OR+students%29+AND+%28visualization+OR+visualisation+OR+visualizations+OR+visualisations+OR+dashboard+OR+dashboards+OR+%22visual+analytics%22%29%2Cpublication_year%3A2023-2026&group_by=primary_location.source.type",
+   "total": 822,
+   "grupos": [
+    {
+     "chave": "https://openalex.org/source-types/journal",
+     "nome": "journal",
+     "n": 308
+    },
+    {
+     "chave": "https://openalex.org/source-types/repository",
+     "nome": "repository",
+     "n": 238
+    },
+    {
+     "chave": "https://openalex.org/source-types/conference",
+     "nome": "conference",
+     "n": 189
+    },
+    {
+     "chave": "https://openalex.org/source-types/book%20series",
+     "nome": "book series",
+     "n": 37
+    },
+    {
+     "chave": "https://openalex.org/source-types/ebook%20platform",
+     "nome": "ebook platform",
+     "n": 9
+    }
+   ]
+  }
+ },
+ "controlo_educacao": {
+  "base": {
+   "pedido": "https://api.openalex.org/works?filter=title_and_abstract.search.exact%3A%28%22large+language+model%22+OR+%22large+language+models%22+OR+LLM+OR+LLMs%29%2Cpublication_year%3A2023-2026%2Cprimary_topic.subfield.id%3A3304&group_by=publication_year",
+   "total": 11186,
+   "grupos": [
+    {
+     "chave": "2026",
+     "nome": "2026",
+     "n": 6043
+    },
+    {
+     "chave": "2025",
+     "nome": "2025",
+     "n": 3157
+    },
+    {
+     "chave": "2024",
+     "nome": "2024",
+     "n": 1499
+    },
+    {
+     "chave": "2023",
+     "nome": "2023",
+     "n": 487
+    }
+   ]
+  },
+  "qualquer": {
+   "pedido": "https://api.openalex.org/works?filter=title_and_abstract.search.exact%3A%28%22large+language+model%22+OR+%22large+language+models%22+OR+LLM+OR+LLMs%29+AND+%28visualization+OR+visualisation+OR+visualizations+OR+visualisations+OR+dashboard+OR+dashboards+OR+%22visual+analytics%22%29%2Cpublication_year%3A2023-2026%2Cprimary_topic.subfield.id%3A3304&group_by=publication_year",
+   "total": 226,
+   "grupos": [
+    {
+     "chave": "2026",
+     "nome": "2026",
+     "n": 133
+    },
+    {
+     "chave": "2025",
+     "nome": "2025",
+     "n": 72
+    },
+    {
+     "chave": "2024",
+     "nome": "2024",
+     "n": 18
+    },
+    {
+     "chave": "2023",
+     "nome": "2023",
+     "n": 3
+    }
+   ]
+  }
+ }
+}

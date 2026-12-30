@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>OpenAlex: quanto, onde e como entra a visualização na literatura sobre modelos de linguagem na educação</title>
+<link rel="stylesheet" href="estilo.css">
+<script>
+function aplicaTema() {
+  var h = location.hash;
+  if (h === "#claro") document.documentElement.dataset.theme = "light";
+  else if (h === "#escuro") document.documentElement.dataset.theme = "dark";
+  else delete document.documentElement.dataset.theme;
+}
+aplicaTema();
+addEventListener("hashchange", aplicaTema);
+</script>
+</head>
+<body>
+<main class="viz-root">
+  <h1>Entre os trabalhos que referem modelos de linguagem e educação, <span id="h-parte"></span> referem também visualização</h1>
+  <p class="sub">Trabalhos de 2023 a 2026 cujo título ou resumo junta modelos de linguagem (LLM) e educação. Três perguntas: quanto entra a visualização, onde se publica e com que subáreas aparece. As outras duas literaturas próximas da tese servem só de comparação.</p>
+
+  <div id="figura"></div>
+
+  <p class="nota">Fontes com mais trabalhos que referem visualização: <span id="fontes"></span>.</p>
+
+  <p class="nota">Fonte: OpenAlex, extração de <span id="data"></span>, pesquisa exata no título e no resumo (filtro <code>title_and_abstract.search.exact</code>), anos de publicação de 2023 a 2026; o ano de 2026 está incompleto. A contagem mede a presença de palavras, e não o conteúdo: há trabalhos contados que referem a educação ou a visualização só de passagem. Um trabalho pode contar em várias subáreas. A precisão das subáreas foi estimada só em parte, numa classificação preliminar de 20 trabalhos por célula, e os termos foram revistos depois de ver os primeiros resultados; por isso a diferença entre barras de subáreas não deve ser lida como ordem de importância. As três literaturas sobrepõem-se. Resumos em falta no OpenAlex ficam de fora. Passe o rato, ou use a tecla Tab, para ver os termos e o pedido de cada linha.</p>
+
+  <details>
+    <summary>Ver os dados em tabela, com o pedido de cada número</summary>
+    <table id="tabela">
+      <thead><tr><th>Painel</th><th>Linha</th><th class="n">Trabalhos</th><th class="n">De</th><th class="n">Parte</th><th>API</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </details>
+
+  <p class="nota">Priem, J., Piwowar, H., &amp; Orr, R. (2022). OpenAlex: A fully-open index of scholarly works, authors, venues, institutions, and concepts. arXiv. <a href="https://doi.org/10.48550/arXiv.2205.01833">https://doi.org/10.48550/arXiv.2205.01833</a></p>
+  <p class="nota temas">Tema da página: <a href="#">do sistema</a> · <a href="#claro">claro</a> · <a href="#escuro">escuro</a></p>
+  <div id="dica" role="status"></div>
+</main>
+<script src="../lib/d3.v7.min.js"></script>
+<script src="dados.js"></script>
+<script src="figura.js"></script>
+</body>
+</html>
